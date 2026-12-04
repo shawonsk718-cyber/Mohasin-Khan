@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AeroX</string>
+    <string name="tab_portal">Portal</string>
+    <string name="tab_music">Music</string>
+    <string name="tab_alerts">Alerts</string>
+    <string name="tab_admin">Admin</string>
+    <string name="floating_window_title">AeroX Mini</string>
+    <string name="overlay_notification_channel">Floating Window &amp; Music</string>
+    <string name="alerts_notification_channel">Admin Broadcasts</string>
+</resources>
